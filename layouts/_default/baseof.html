@@ -10,19 +10,24 @@
     <div class="left">
       <header>
         <h1>
-          <a href="/"
-            >LABR is<br />
-            <span>Tega Brain & Sam Lavigne</span></a
-          >
+          <a href="/"></a>
+            LABR is
+            <br />
+            <span>Tega Brain & Sam Lavigne</span>
+          </a>
         </h1>
+    
 
+      </br>
         <p>
-          <a href="/bio">Bio</a> ///
-          <a href="mailto:labr.io.studio@gmail.com">Contact</a>
+          <a href="/about">About</a> &nbsp &nbsp &nbsp
+         
+          <!-- <a href="mailto:labr.io.studio@gmail.com">Email</a> -->
         </p>
+
       </header>
 
-      <h2>Selected Works</h2>
+      <!-- <h2>Selected Works</h2> -->
       {{ range $i,$p := where .Site.RegularPages.ByPublishDate.Reverse "Type"
       "projects"}}
       <div>
