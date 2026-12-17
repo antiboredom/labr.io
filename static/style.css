@@ -66,6 +66,7 @@ img {
   body {
     grid-template-columns: 1fr;
     gap: 0px;
+    padding: 15px;
   }
 
   .left {
