@@ -25,7 +25,7 @@ Read more about the project in [The Battle to Control the Media Cycle](https://d
 
 ![](diagram.gif)
 
-<iframe width="824" height="464" src="https://www.youtube.com/embed/RlFW1gL6AGU" title="Synthetic Messenger Performance 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" src="https://www.youtube.com/embed/RlFW1gL6AGU" title="Synthetic Messenger Performance 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Credits
 
