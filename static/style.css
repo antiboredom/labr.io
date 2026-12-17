@@ -61,3 +61,28 @@ img {
 .right {
   max-width: 100ch;
 }
+
+@media (max-width: 800px) {
+  body {
+    grid-template-columns: 1fr;
+    gap: 0px;
+  }
+
+  .left {
+    position: relative;
+    top: auto;
+    left: auto;
+    align-self: auto;
+  }
+
+  .left {
+    font-size: 14px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 30px;
+    margin-bottom: 0;
+  }
+}
