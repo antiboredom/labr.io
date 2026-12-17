@@ -22,6 +22,8 @@ date: 2020-01-01
 ![](NYAPARTMENT-BookArts.jpg)
 ###### Exhibition view, Performing Documents: Modes of Assembling, Center for Book Arts, New York City. ‘Tega Brain and Sam Lavigne – New York Apartment.' © the artists.
 
+<iframe src="https://www.youtube.com/embed/S8NUxrCu-F8" title="New York Apartment video" style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ### Credits
 
 Commissioned by the Whitney Museum for the [Artport collection](https://whitney.org/artport), curated by Christiane Paul.

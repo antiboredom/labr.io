@@ -5,7 +5,7 @@ date: 2020-05-01
 
 #### video
 
-<iframe title="vimeo-player" src="https://player.vimeo.com/video/461651335?h=2a7a9c67f3" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/461651335?h=2a7a9c67f3" style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
 
 Tega Brain and Sam Lavigne discussed data, AI, and IBM’s toxic legacies with filmmaker Hannah Jayanti while exploring the abandoned IBM Country Club in Endicott, New York.
 
