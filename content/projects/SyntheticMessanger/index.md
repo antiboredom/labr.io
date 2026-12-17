@@ -2,6 +2,7 @@
 title: "Synthetic Messenger"
 date: 2021-01-01
 ---
+
 ##### 2021 - web, zoom
 
 [https://syntheticmessenger.labr.io/](https://syntheticmessenger.labr.io/)
@@ -10,11 +11,11 @@ date: 2021-01-01
 
 Synthetic Messenger was a botnet performance that attempted to artificially inflate the value of climate news. Every day the system searched the internet for news articles covering climate change. Then 100 bots visited each article and clicked on every ad they could find.
 
-The performance ran for two weeks, and took place inside of a Zoom call that was available to the public. 
+The performance ran for two weeks, and took place inside of a Zoom call that was available to the public.
 
 Read more about the project in [The Battle to Control the Media Cycle](https://dingdingding.org/issue-4/the-battle-to-control-the-carbon-media-cycle/) published in Ding Magazine.
 
-<iframe title="vimeo-player" src="https://player.vimeo.com/video/561052061?h=2842fdd5c7" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/561052061?h=2842fdd5c7" style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
 
 ![](Synthetic-Messenger-News.jpg)
 
@@ -25,7 +26,6 @@ Read more about the project in [The Battle to Control the Media Cycle](https://d
 ![](diagram.gif)
 
 <iframe width="824" height="464" src="https://www.youtube.com/embed/RlFW1gL6AGU" title="Synthetic Messenger Performance 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 
 ### Credits
 
