@@ -12,6 +12,6 @@ title: "About"
 
 <a href="mailto:labr.io.studio@gmail.com">Email</a> </br>
 [@tegabrain](https://www.instagram.com/tegabrain/) </br>
-[@samlavgine](https://www.instagram.com/samlavigne/)
+[@samlavigne](https://www.instagram.com/samlavigne/)
 
 ![](heads.jpg)

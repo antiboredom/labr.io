@@ -28,12 +28,25 @@
       </header>
 
       <!-- <h2>Selected Works</h2> -->
-      {{ range $i,$p := where .Site.RegularPages.ByPublishDate.Reverse "Type"
-      "projects"}}
+      {{ with .Site.GetPage "/projects" }}
+      {{ range .Pages.ByDate.Reverse }}
+      {{ if .IsSection }}
+      <div>{{ .Title }}</div>
+      <div class="submenu">
+        {{ range .Pages.ByWeight }}
+        <div>
+          <a href="{{ .Permalink }}">{{ .Title }}</a>
+          <date>({{ .Date.Format "2006" }})</date>
+        </div>
+        {{ end }}
+      </div>
+      {{ else }}
       <div>
         <a href="{{ .Permalink }}">{{ .Title }}</a>
         <date>({{ .Date.Format "2006" }})</date>
       </div>
+      {{ end }}
+      {{ end }}
       {{ end }}
     </div>
 
