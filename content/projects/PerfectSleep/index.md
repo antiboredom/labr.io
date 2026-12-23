@@ -33,7 +33,7 @@ The work was awarded an Award of Distinction at Ars Electronica in 2022.
 
 ###### Photo: Michael Habes
 
-![](MSH_tempoDoku_0859.jpg)
+![](MSH_TempoDoku_0859.jpg)
 
 ###### Photo: Michael Habes
 
