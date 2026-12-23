@@ -47,6 +47,7 @@ With thanks to Dr. Simon David Hirsbrunner for collaborating on the background r
 - [Wie Bots fürs Klima kämpfen](https://www.spiegel.de/wissenschaft/technik/klima-wie-100-bots-der-klimakrise-zu-mehr-aufmerksamkeit-verhelfen-sollen-a-26d00885-7986-4b66-8072-65194336b700), _Der Spiegel_.
 - [This Bot Clicking Ads on Climate Articles Shows the News Is Broken](https://gizmodo.com/this-bot-clicking-ads-on-climate-articles-shows-the-new-1847123170), _Gizmodo_.
 - [The Battle to Control the Carbon Media Cycle](https://dingdingding.org/issue-4/the-battle-to-control-the-carbon-media-cycle/), _Ding_.
+- [These bots are clicking on millions of ads — for the climate](https://grist.org/technology/bots-climate-change-ads-media-cycle/), _Grist_.
 
 ### Exhibitions
 

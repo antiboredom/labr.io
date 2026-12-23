@@ -5,7 +5,7 @@ weight: 1
 aliases: ["/projects/offset/"]
 ---
 
-##### 2024 - website, offsetting methodologies
+##### 2023-2024 - website, offsetting methodologies
 
 https://offset.labr.io/
 
@@ -48,3 +48,5 @@ Neutralize your emissions today by purchasing a premium carbon credit certificat
 - [Go to Red Hook to Heckle Some Oil and Gas Execs](https://hellgatenyc.com/sam-lavigne-tega-brain-offset-pioneer-works/), _Hell Gate_.
 - [These artists want your help distracting fossil fuel executives](https://www.theartnewspaper.com/2025/10/14/tega-brain-sam-lavigne-pioneer-works-how-to-get-to-zero), _The Art Newspaper_.
 - [Climate Hacks](https://pioneerworks.org/news/tega-brain-and-sam-lavigne-how-to-get-to-zero), _Broadcast_.
+- [Eco-Crime Pays: New Scheme Lets You Trade 'Industrial Sabotage' for Carbon Credits](https://gizmodo.com/offset-carbon-credits-industrial-sabotage-1850114026), _Gizmodo_.
+- - [These bots are clicking on millions of ads — for the climate](https://grist.org/technology/bots-climate-change-ads-media-cycle/), _Grist_.

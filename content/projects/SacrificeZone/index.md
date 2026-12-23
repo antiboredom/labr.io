@@ -3,7 +3,7 @@ title: "Sacrifice Zone"
 date: 2020-05-01
 ---
 
-#### video
+##### 2020 - single-channel video, 18.01 min.
 
 <iframe title="vimeo-player" src="https://player.vimeo.com/video/461651335?h=2a7a9c67f3" style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
 

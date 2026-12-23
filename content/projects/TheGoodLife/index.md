@@ -23,10 +23,9 @@ Commissioned by Rhizome and published online as a part of the First Look Series 
 
 ### Press / External
 
-[Japan Media Arts Festival (Jury Selection)](https://j-mediaarts-festival.bunka.go.jp/en/award/single/the-good-life/index-2.html)
-
-[Creative Applications Network](http://www.creativeapplications.net/news/corporate-malfeasance-as-service-the-enron-email-simulator/)
-
-[Creators Project](https://www.vice.com/en/article/enron-500000-email-experiment/)
-
-[Technically](https://technical.ly/brooklyn/2016/11/22/enron-emails-good-life-art/)
+- [The Good Life](https://j-mediaarts-festival.bunka.go.jp/en/award/single/the-good-life/index-2.html), Jury Selection, Art Division, 21st Japan Media Arts Festival.
+- [Corporate Malfeasance as Service – The Enron Email Simulator](http://www.creativeapplications.net/news/corporate-malfeasance-as-service-the-enron-email-simulator/), _Creative Applications Network_.
+- [Experience Enron's Everyday Evil with a 500,000+ Email Experiment](https://www.vice.com/en/article/enron-500000-email-experiment/), _Vice_, The Creators Project.
+- [What Enron's emails tell us about artificial intelligence](https://technical.ly/brooklyn/2016/11/22/enron-emails-good-life-art/), _Technical.ly Brooklyn_.
+- [The death of a corporation, through 500,000 emails](https://technical.ly/uncategorized/sam-lavigne-enron/), _Technical.ly Brooklyn_.
+- [Artists Sam Lavigne and Tega Brain Send Warm Thoughts at Dimensions Variable](https://www.miaminewtimes.com/uncategorized/sam-lavigne-and-tega-brains-get-well-soon-at-dimensions-variable-11669247/), _Miami New Times_.
