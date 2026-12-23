@@ -9,38 +9,46 @@ date: 2016-01-01
 
 Smell Dating is the world’s first smell based dating service that invites people to find new connections using only their noses.
 
-*1. We send you a t-shirt. 2. You wear the shirt for three days and three nights without deodorant. 3. You return the shirt to us in a prepaid envelope. 4. We send you swatches of t-shirts worn by a selection of other individuals. 5. You smell the samples and tell us who you like. 6. If someone whose smell you like likes the smell of you too, we’ll facilitate an exchange of contact information. 7. The rest is up to you.*
+_1. We send you a t-shirt. 2. You wear the shirt for three days and three nights without deodorant. 3. You return the shirt to us in a prepaid envelope. 4. We send you swatches of t-shirts worn by a selection of other individuals. 5. You smell the samples and tell us who you like. 6. If someone whose smell you like likes the smell of you too, we’ll facilitate an exchange of contact information. 7. The rest is up to you._
 
 Smell is one of the most poignant and evocative experiences afforded by the human sensory apparatus and much can be gleaned from a potential mate’s smell. There is a growing body of research that suggests a person's gender, age, and predisposition to illness may be detected from their "smell signature.” Some researchers even speculate that high contemporary divorce rates may be related to the overuse of deodorants and the underuse of our natural olfactory intelligence. Smell Dating invites participants to trust their olfactory intuition and choose dates based on ancient molecular cues.
 
 The work is performed as a participatory dating service and has also been realized as a gallery installation.
 
-<iframe title="vimeo-player" src="https://player.vimeo.com/video/155320646?h=e416440ceb" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/155320646?h=e416440ceb" style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
 
 ![](smell1-lg.gif)
 
 ![](sdny1.jpg)
+
 ###### Smell Dating, New York
 
 ![](sdny2.jpg)
+
 ###### Smell Dating, New York
 
 ![](sdny3.jpg)
+
 ###### Smell Dating, New York
 
 ![](sdny4.jpg)
+
 ###### Smell Dating, New York
 
 ![](cac1.jpg)
+
 ###### Smell Dating, Chronus Art Center, Shanghai
 
 ![](cac2.jpg)
+
 ###### Smell Dating, Chronus Art Center, Shanghai
 
 ![](cac3.jpg)
+
 ###### Smell Dating, Chronus Art Center, Shanghai
 
 ![](idfa.jpg)
+
 ###### Smell Dating, IDFA, Amsterdam
 
 ![](sd.jpeg)
@@ -51,12 +59,13 @@ The work is performed as a participatory dating service and has also been realiz
 
 ![](SmellDating-4.jpg)
 
-<iframe title="vimeo-player" src="https://player.vimeo.com/video/163888525?h=ed9ba18c57" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/163888525?h=ed9ba18c57" style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
 
 ###### Press supercut (video by Tega Brain)
 
 ### Press/External
-*Featured in The Guardian US, Huffington Post, Buzzfeed, The Ellen DeGeneres Show, The New York Observer, Fox8, Reuters TV, Al Jazeera, The Creators Project, HuffPost Love and Sex Podcast, ABC News, Time Magazine, The Times of India, Glamour Magazine, Marie Claire, Time Out New York, Time Magazine, Gizmodo, Brooklyn Paper, Il Fatto Quotidiano, Irish Examiner, Radio Hamburg, Australian Broadcasting Corporation, Fortune, Daily Mail, New York Daily News, Tech Insider, South China Morning Post, Vice Japan.*
+
+_Featured in The Guardian US, Huffington Post, Buzzfeed, The Ellen DeGeneres Show, The New York Observer, Fox8, Reuters TV, Al Jazeera, The Creators Project, HuffPost Love and Sex Podcast, ABC News, Time Magazine, The Times of India, Glamour Magazine, Marie Claire, Time Out New York, Time Magazine, Gizmodo, Brooklyn Paper, Il Fatto Quotidiano, Irish Examiner, Radio Hamburg, Australian Broadcasting Corporation, Fortune, Daily Mail, New York Daily News, Tech Insider, South China Morning Post, Vice Japan._
 
 [The Guardian](https://www.theguardian.com/lifeandstyle/2016/apr/27/smell-dating-does-sniffing-out-potential-lovers)
 
@@ -82,5 +91,4 @@ The work is performed as a participatory dating service and has also been realiz
 
 ### Credits
 
-Thanks to the [Useless Press](http://uselesspress.org/), [Imp Kerr](http://impkerr.com/), ITP NYU, School for Poetic Computation, Bruce Kimball from Monell Labs and Amy R. Gordon from Karolinska Institutet. 
-
+Thanks to the [Useless Press](http://uselesspress.org/), [Imp Kerr](http://impkerr.com/), ITP NYU, School for Poetic Computation, Bruce Kimball from Monell Labs and Amy R. Gordon from Karolinska Institutet.
